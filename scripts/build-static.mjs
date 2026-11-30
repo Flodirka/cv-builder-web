@@ -17,8 +17,8 @@ const staticContentSecurityPolicy = [
   "img-src 'self' data: blob:",
   "font-src 'self'",
   "style-src 'self' 'unsafe-inline'",
-  "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'",
-  "connect-src 'self' data: https://cv-builder-relay.flodirka.workers.dev",
+  "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://static.cloudflareinsights.com/beacon.min.js",
+  "connect-src 'self' data: https://cv-builder-relay.flodirka.workers.dev https://cloudflareinsights.com/cdn-cgi/rum",
   "worker-src 'self' blob:",
   "child-src 'self' blob:"
 ].join("; ");

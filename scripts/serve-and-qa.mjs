@@ -59,6 +59,7 @@ try {
   await import("./static-editor-layout-qa.mjs");
   await import("./static-japanese-qa.mjs");
   await import("./connected-builder-pairing-qa.mjs");
+  await import("./static-analytics-qa.mjs");
 } finally {
   await new Promise((resolveClose, rejectClose) =>
     server.close((error) => (error ? rejectClose(error) : resolveClose()))

@@ -2674,6 +2674,11 @@ export function BlockEditor({ initialBlocks, initialPersonName }: BlockEditorPro
                   Your resume is not uploaded by this editor. Edits stay in browser memory. A draft
                   is stored in this browser only when you choose “Save draft in browser”.
                 </p>
+                <p>
+                  The published site uses Cloudflare Web Analytics for visits and page performance.
+                  Resume contents are not included. Analytics respects Do Not Track and Global
+                  Privacy Control and uses no cookies or persistent visitor identifiers.
+                </p>
               </section>
               <section>
                 <h3>Templates and files</h3>

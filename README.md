@@ -29,7 +29,7 @@ _The published editor with a fictional sample resume. Editing and PDF export run
 | Build your document                                                    | Keep control of your data                           |
 | ---------------------------------------------------------------------- | --------------------------------------------------- |
 | Fifteen templates, including two-column layouts and a Japanese example | Editing, local drafts and PDF export in the browser |
-| English, Russian and Japanese text with bundled fonts                  | No account, analytics or advertising                |
+| English, Russian and Japanese text with bundled fonts                  | No account or advertising                           |
 | Editable columns, tables, photos and heading icons                     | Markdown and JSON import/export                     |
 | A4 text/vector PDF with a preview of every page                        | Local ATS preflight and finished-PDF inspection     |
 
@@ -108,8 +108,10 @@ font coverage is not included.
 
 - Editing, draft storage, local import/export, PDF generation, and finished-PDF inspection run in
   the browser.
-- The editor has no accounts, analytics, advertising, upload API, database, or server-side PDF
+- The editor has no accounts, advertising, upload API, database, or server-side PDF
   processing.
+- Cloudflare Web Analytics measures visits and page performance without resume contents, cookies,
+  or persistent visitor identifiers. Do Not Track and Global Privacy Control disable it.
 - `Save draft in browser` saves one draft in this site's browser storage. `Clear local data` removes
   it.
 - The service worker caches only application files for offline use. It does not cache resume data.
