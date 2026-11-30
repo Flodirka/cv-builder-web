@@ -15,8 +15,10 @@ maintainer curates the roadmap and is the only person who approves changes to `m
 
 1. Open one focused PR against `main`. Explain the user-visible result and link the related issue,
    if there is one.
-2. Keep the public application local-first. Do not add server persistence, analytics, accounts,
+2. Keep the public application local-first. Do not add server persistence, accounts,
    Notion, n8n, Telegram, raw HTML import, or a PDF rendering service.
+   Website analytics must exclude resume contents, cookies, and persistent visitor identifiers
+   and must honor Do Not Track and Global Privacy Control.
 3. Add or update focused tests when behavior changes, and update public documentation when the
    contributor workflow, privacy model, or supported behavior changes.
 4. Wait for maintainer review. Every PR needs the required checks and maintainer approval before it

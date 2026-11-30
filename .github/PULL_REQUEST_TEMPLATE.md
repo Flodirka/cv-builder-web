@@ -10,7 +10,9 @@ Describe the user-visible result. Link the related issue, if any.
 
 ## Privacy and public-release boundary
 
-- [ ] This does not add analytics, accounts, remote resume storage, or server-side PDF handling.
+- [ ] This does not add accounts, remote resume storage, or server-side PDF handling.
+- [ ] Analytics excludes resume contents, cookies, and persistent visitor identifiers and honors
+      Do Not Track and Global Privacy Control.
 - [ ] This does not add real resumes, personal contacts, secrets, credentials, or private URLs.
 - [ ] This does not add Notion, n8n, Telegram, or other owner-automation integrations.
 

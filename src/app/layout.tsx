@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { WebAnalytics } from "./editor/WebAnalytics";
 import "./fonts.css";
 import "./globals.css";
 
@@ -13,7 +14,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <meta name="referrer" content="no-referrer" />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <WebAnalytics siteId="3aa7cd34a2b448339a5fe43be1a59232" />
+      </body>
     </html>
   );
 }
