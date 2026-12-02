@@ -26,13 +26,7 @@ const imageBlock = (
 });
 
 type SectionKey =
-  | "summary"
-  | "experience"
-  | "education"
-  | "projects"
-  | "skills"
-  | "languages"
-  | "certificates";
+  "summary" | "experience" | "education" | "projects" | "skills" | "languages" | "certificates";
 
 const sectionTitles: Record<Resume["language"], Record<SectionKey, string>> = {
   ja: {
