@@ -40,8 +40,7 @@ export type ResumeImportPreview = {
 };
 
 export type ResumeImportResult =
-  | { ok: true; preview: ResumeImportPreview }
-  | { ok: false; error: string };
+  { ok: true; preview: ResumeImportPreview } | { ok: false; error: string };
 
 const entryFields = ["Subtitle", "Start", "End", "Location", "Description", "Link"] as const;
 type EntryField = (typeof entryFields)[number];
@@ -142,13 +141,12 @@ const parseBlockAttributes = (value: string): ParsedBlockAttributes => {
     ...(icon ? { icon } : {}),
     ...(columns ? { columns } : {}),
     ...Object.fromEntries(
-      ["underline", "uppercase", "bold"].flatMap(
-        (key): Array<[string, boolean]> =>
-          attributes.get(key) === "true"
-            ? [[key, true]]
-            : attributes.get(key) === "false"
-              ? [[key, false]]
-              : []
+      ["underline", "uppercase", "bold"].flatMap((key): Array<[string, boolean]> =>
+        attributes.get(key) === "true"
+          ? [[key, true]]
+          : attributes.get(key) === "false"
+            ? [[key, false]]
+            : []
       )
     )
   };
@@ -962,15 +960,13 @@ export function importResumePlainText(source: string): ResumeImportResult {
       text: fullName,
       visible: true
     },
-    ...paragraphs.map(
-      (text, index): ResumeBlock => ({
-        id: importBlockId(index + 1),
-        type: "paragraph",
-        zone: "main",
-        text: text.replace(/\s*\n\s*/gu, " "),
-        visible: true
-      })
-    )
+    ...paragraphs.map((text, index): ResumeBlock => ({
+      id: importBlockId(index + 1),
+      type: "paragraph",
+      zone: "main",
+      text: text.replace(/\s*\n\s*/gu, " "),
+      visible: true
+    }))
   ];
   const language: Resume["language"] = /\p{Script=Cyrillic}/u.test(normalized) ? "ru" : "en";
   const resume = emptyResume(language, fullName, blocks);

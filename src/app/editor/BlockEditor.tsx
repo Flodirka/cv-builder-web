@@ -546,15 +546,7 @@ export function restoreDeletedBlock(blocks: ResumeBlock[], deleted: DeletedBlock
 const entryDate = (entry: ResumeEntry) => [entry.start, entry.end].filter(Boolean).join(" - ");
 
 type ActionIconName =
-  | "move-up"
-  | "move-down"
-  | "hide"
-  | "show"
-  | "plus"
-  | "trash"
-  | "grip"
-  | "file"
-  | "upload";
+  "move-up" | "move-down" | "hide" | "show" | "plus" | "trash" | "grip" | "file" | "upload";
 
 function ActionIcon({ name }: { name: ActionIconName }) {
   return (
